@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SympScan++
 
 SympScan++ is a modern, mobile-first React app featuring a WhatsApp-style **AI chat** experience with **offline-first storage**, **voice input**, and an **offline sync queue** that automatically retries when connectivity returns.
@@ -81,3 +82,7 @@ Add screenshots/gifs here:
 
 - **Voice input support varies by browser**. If unsupported or permission is denied, the UI will show an error message.
 - The “sync” step is currently a **mock** function (placeholder) and can be replaced with a real API call when a backend is available.
+=======
+# sympscan++
+An offline-first, voice-driven AI assistant designed to bridge the rural healthcare gap in India through preliminary symptom analysis.
+>>>>>>> 75aaab1c8354a9fdda4ea7f6ad729cc43e4ee149
